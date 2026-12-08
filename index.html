@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1"
+  />
+
+  <meta name="theme-color" content="#c4dae8" />
+
+  <meta
+    name="description"
+    content="Casa Peluda — conectando animais resgatados a novos lares com afeto e responsabilidade."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=DM+Serif+Display:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/index.css" />
+
+  <title>Casa Peluda — Adoção com afeto</title>
+</head>
+
+<body>
+
+  <main class="site-shell">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="topbar">
+
+      <!-- Logo -->
+      <a
+        class="brand"
+        href="#inicio"
+        aria-label="Casa Peluda, página inicial"
+      >
+        <span class="brand-mark">🐾</span>
+
+        <span>
+          casa<br />
+          <em>peluda</em>
+        </span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav
+        class="desktop-nav"
+        aria-label="Navegação principal"
+      >
+        <a href="#animais">Adotar</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#historia">Nossa história</a>
+      </nav>
+
+      <!-- Ações do Header -->
+      <div class="topbar-actions">
+
+        <button
+          class="text-action desktop-only"
+          data-toast="Obrigada por querer ajudar. Em breve, você poderá se cadastrar como lar temporário."
+        >
+          Seja lar temporário <span>↘</span>
+        </button>
+
+        <button
+          class="menu-button"
+          aria-label="Abrir menu"
+          id="menu-button"
+        >
+          ☰
+        </button>
+
+      </div>
+
+      <!-- Menu Mobile -->
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Navegação móvel"
+      >
+        <a href="#animais">Adotar</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#historia">Nossa história</a>
+
+        <button
+          data-toast="Obrigada por querer ajudar. Em breve, você poderá se cadastrar como lar temporário."
+        >
+          Seja lar temporário <span>→</span>
+        </button>
+      </nav>
+
+    </header>
+
+
+    <!-- ==================== HERO ==================== -->
+    <section
+      id="inicio"
+      class="hero-section"
+    >
+
+      <div class="hero-grid">
+
+        <!-- Texto principal -->
+        <div class="hero-copy reveal">
+
+          <p class="eyebrow">
+            <span></span>
+            adoção responsável, São Paulo
+          </p>
+
+          <h1>
+            Um encontro<br />
+            <i>pode mudar</i><br />
+            duas vidas.
+          </h1>
+
+          <p class="hero-description">
+            Aqui, cada focinho tem uma história.
+            A próxima pode começar na sua casa.
+          </p>
+
+          <div class="hero-cta-row">
+
+            <button
+              class="primary-cta"
+              data-scroll="#animais"
+            >
+              Conheça quem espera por você
+              <span>→</span>
+            </button>
+
+            <a
+              href="#como-funciona"
+              class="round-link"
+              aria-label="Saiba como funciona"
+            >
+              ↘
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- Imagem principal -->
+        <div class="hero-visual reveal visual-delay">
+
+          <div class="hero-image-wrap">
+
+            <img src="img/home page certo.jpg" alt="">
+
+            <div class="image-corner-label">
+              feito para<br />
+              <strong>dar amor</strong>
+            </div>
+
+          </div>
+
+          <div class="hero-stamp">
+            🐾
+            <span>
+              todo amor<br />
+              merece casa
+            </span>
+          </div>
+
+          <div class="hero-pet-note">
+            <span class="note-dot"></span>
+            +34 histórias<br />
+            esperando por você
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Frase inferior -->
+      <div class="hero-bottom-line">
+        <span>CASA É ONDE O AMOR TEM PATAS</span>
+        <span>CASA É ONDE O AMOR TEM PATAS</span>
+        <span>CASA É ONDE O AMOR TEM PATAS</span>
+      </div>
+
+    </section>
+
+
+    <!-- ==================== ADOÇÃO ==================== -->
+    <section
+      id="animais"
+      class="adoption-section"
+    >
+
+      <!-- Título da seção -->
+      <div class="section-heading">
+
+        <div>
+
+          <p class="eyebrow dark-eyebrow">
+            <span></span>
+            encontre seu par
+          </p>
+
+          <h2>
+            Eles estão<br />
+            <i>prontos para</i>
+            <span>amar.</span>
+          </h2>
+
+        </div>
+
+        <p class="section-intro">
+          Todos os nossos animais são acompanhados com carinho,
+          saúde e muita história para contar.
+        </p>
+
+      </div>
+
+
+      <!-- Filtros -->
+      <div class="catalogue-toolbar">
+
+        <div
+          class="filter-pills"
+          aria-label="Filtrar animais"
+        >
+          <button
+            class="active"
+            data-filter="Todos"
+          >
+            Todos
+          </button>
+
+          <button data-filter="Cão">
+            Cães
+          </button>
+
+          <button data-filter="Gato">
+            Gatos
+          </button>
+        </div>
+
+
+        <button
+          class="location-control"
+          data-toast="Em breve você poderá escolher sua região."
+        >
+          ⌖ São Paulo
+        </button>
+
+      </div>
+
+
+      <!-- Lista de animais -->
+      <div
+        class="pet-grid"
+        id="pet-grid"
+        
+      ></div>
+
+
+      <!-- Rodapé do catálogo -->
+      <div class="catalogue-footnote">
+
+        ✦
+
+        <span>
+          Não encontrou seu par?
+          Novas histórias chegam todos os dias.
+        </span>
+
+        <button
+          data-toast="Em breve, você receberá novidades de novos resgates."
+        >
+          Quero receber novidades →
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== COMO FUNCIONA ==================== -->
+    <section
+      id="como-funciona"
+      class="steps-section"
+    >
+
+      <!-- Introdução -->
+      <div class="steps-intro">
+
+        <p class="eyebrow cream-eyebrow">
+          <span></span>
+          simples, humano, consciente
+        </p>
+
+        <h2>
+          Um caminho<br />
+          feito <i>com</i> carinho.
+        </h2>
+
+        <p>
+          Estamos do seu lado desde o primeiro olhar
+          até os primeiros dias na nova casa.
+        </p>
+
+        <button
+          class="outline-cta"
+          data-scroll="#animais"
+        >
+          Ver animais disponíveis →
+        </button>
+
+      </div>
+
+
+      <!-- Etapas -->
+      <ol class="steps-list">
+
+        <li>
+
+          <span class="step-number">
+            01
+          </span>
+
+          <div>
+            <h3>
+              Escolha com calma
+            </h3>
+
+            <p>
+              Conheça as histórias, jeitos e necessidades
+              de cada animal.
+            </p>
+          </div>
+
+          <span>↘</span>
+
+        </li>
+
+
+        <li>
+
+          <span class="step-number">
+            02
+          </span>
+
+          <div>
+            <h3>
+              Converse com a gente
+            </h3>
+
+            <p>
+              Um bate-papo honesto para encontrarmos
+              o melhor encontro.
+            </p>
+          </div>
+
+          <span>↘</span>
+
+        </li>
+
+
+        <li>
+
+          <span class="step-number">
+            03
+          </span>
+
+          <div>
+            <h3>
+              Comece uma história
+            </h3>
+
+            <p>
+              Prepare o cantinho e receba amor
+              em sua forma mais sincera.
+            </p>
+          </div>
+
+          <span>↘</span>
+
+        </li>
+
+      </ol>
+
+    </section>
+
+
+    <!-- ==================== NOSSA HISTÓRIA ==================== -->
+    <section
+      id="historia"
+      class="story-section"
+    >
+
+      <!-- Foto -->
+      <div class="story-photo">
+
+        <img src="img/yorkshire.jpg" alt="">
+
+        <div class="photo-seal">
+          100%<br />
+          <small>amor</small>
+        </div>
+
+      </div>
+
+
+      <!-- Texto -->
+      <div class="story-copy">
+
+        <p class="eyebrow dark-eyebrow">
+          <span></span>
+          mais que adoção
+        </p>
+
+        <h2>
+          Uma rede para<br />
+          <i>cuidar do que</i><br />
+          importa.
+        </h2>
+
+        <p>
+          A Casa Peluda aproxima pessoas de animais resgatados.
+          Acreditamos em encontros conscientes, apoio contínuo
+          e lares que respeitam cada tempo, cada medo e cada
+          salto de alegria.
+        </p>
+
+
+        <!-- Impacto -->
+        <div class="impact-row">
+
+          <div>
+            <strong>1.284</strong>
+            <span>vidas transformadas</span>
+          </div>
+
+          <div>
+            <strong>18</strong>
+            <span>parceiros locais</span>
+          </div>
+
+        </div>
+
+
+        <button
+          class="inline-cta"
+          data-toast="Sua mensagem chegou. Obrigada por fazer parte dessa rede!"
+        >
+          Conheça nossa rede →
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== ENCERRAMENTO ==================== -->
+    <section class="closing-section">
+
+      <p>
+        uma casa muda tudo
+      </p>
+
+      <h2>
+        Tem espaço<br />
+        para mais <i>amor?</i>
+      </h2>
+
+      <button
+        class="light-cta"
+        data-scroll="#animais"
+      >
+        Quero adotar →
+      </button>
+
+    </section>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+
+      <!-- Logo -->
+      <a
+        class="brand footer-brand"
+        href="#inicio"
+      >
+        <span class="brand-mark">🐾</span>
+
+        <span>
+          casa<br />
+          <em>peluda</em>
+        </span>
+      </a>
+
+      <p>
+        Feito com carinho para criar novos começos.
+      </p>
+
+      <div>
+        <a href="#inicio">
+          Instagram
+        </a>
+
+        <a href="#inicio">
+          Contato
+        </a>
+      </div>
+
+    </footer>
+
+
+    <!-- ==================== MODAL ==================== -->
+    <div
+      class="modal-backdrop"
+      id="modal-backdrop"
+      hidden
+    >
+
+      <section
+        class="pet-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+
+        <!-- Fechar modal -->
+        <button
+          class="close-modal"
+          id="close-modal"
+          aria-label="Fechar perfil"
+        >
+          ×
+        </button>
+
+
+        <!-- Imagem do animal -->
+        <img
+          id="modal-image"
+          alt=""
+        />
+
+
+        <!-- Informações -->
+        <div class="modal-copy">
+
+          <p class="eyebrow dark-eyebrow">
+            <span></span>
+            pronto para conhecer você
+          </p>
+
+          <h2 id="modal-title"></h2>
+
+          <p id="modal-description"></p>
+
+          <button
+            class="primary-cta"
+            id="modal-cta"
+          >
+            Quero conhecer →
+          </button>
+
+        </div>
+
+      </section>
+
+    </div>
+
+
+    <!-- ==================== TOAST ==================== -->
+    <div
+      class="toast-message"
+      id="toast"
+      role="status"
+      hidden
+    ></div>
+
+  </main>
+
+
+  <!-- JavaScript -->
+  <script
+    type="module"
+    src="/src/main.js"
+  ></script>
+
+</body>
+
+</html>
